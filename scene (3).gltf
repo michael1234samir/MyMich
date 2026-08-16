@@ -1,0 +1,463 @@
+{
+  "accessors": [
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 2641,
+      "max": [
+        0.12131403386592865,
+        0.08165229111909866,
+        0.10601472109556198
+      ],
+      "min": [
+        -0.15762822329998016,
+        -0.06123962998390198,
+        -0.06580237299203873
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 3,
+      "byteOffset": 31692,
+      "componentType": 5126,
+      "count": 2641,
+      "max": [
+        1.0,
+        1.0,
+        0.9999999403953552
+      ],
+      "min": [
+        -1.0,
+        -0.9999999403953552,
+        -0.9999999403953552
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 2641,
+      "max": [
+        1.0,
+        0.9999999403953552,
+        0.9999999403953552,
+        1.0
+      ],
+      "min": [
+        -1.0,
+        -0.9999999403953552,
+        -0.9999999403953552,
+        -1.0
+      ],
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 2641,
+      "max": [
+        0.9121220111846924,
+        0.9958599805831909
+      ],
+      "min": [
+        0.00596599979326129,
+        0.006345987319946289
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5125,
+      "count": 10752,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 2,
+      "max": [
+        1.0000001192092896,
+        1.22366092952797e-13,
+        3.89414338997085e-07,
+        0.0,
+        1.3440480672866073e-10,
+        1.0,
+        0.0,
+        0.0,
+        3.89414338997085e-07,
+        0.00034483178751543164,
+        1.0,
+        0.0,
+        1.1888745987675975e-08,
+        0.0,
+        2.8150828293872082e-14,
+        1.0
+      ],
+      "min": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        -0.00034483178751543164,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        -5.4305662189335635e-08,
+        0.0,
+        1.0
+      ],
+      "type": "MAT4"
+    },
+    {
+      "bufferView": 0,
+      "componentType": 5123,
+      "count": 2641,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "byteOffset": 42256,
+      "componentType": 5126,
+      "count": 2641,
+      "max": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "type": "VEC4"
+    }
+  ],
+  "asset": {
+    "extras": {
+      "author": "QuickDriftVR (https://sketchfab.com/QuickDriftVR)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/duck-season-camera-9f7b5b6d4adb454f8124ebb163da80b5",
+      "title": "Duck Season Camera"
+    },
+    "generator": "Sketchfab-16.8.0",
+    "version": "2.0"
+  },
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 21128,
+      "byteStride": 8,
+      "name": "shortBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 43008,
+      "byteOffset": 21128,
+      "name": "floatBufferViews",
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 21128,
+      "byteOffset": 64136,
+      "byteStride": 8,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 63384,
+      "byteOffset": 85264,
+      "byteStride": 12,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 84512,
+      "byteOffset": 148648,
+      "byteStride": 16,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 128,
+      "byteOffset": 233160,
+      "name": "floatBufferViews"
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 233288,
+      "uri": "ene.bin"
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/duck_season_camera_baseColor.png"
+    },
+    {
+      "uri": "textures/duck_season_camera_normal.png"
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "name": "duck_season_camera",
+      "normalTexture": {
+        "index": 1
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.6
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "camera_smd_duck_season_camera_0",
+      "primitives": [
+        {
+          "attributes": {
+            "JOINTS_0": 6,
+            "NORMAL": 1,
+            "POSITION": 0,
+            "TANGENT": 2,
+            "TEXCOORD_0": 3,
+            "TEXCOORD_1": 3,
+            "WEIGHTS_0": 7
+          },
+          "indices": 4,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "children": [
+        1
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.220446049250313e-16,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        2.220446049250313e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Sketchfab_model"
+    },
+    {
+      "children": [
+        2
+      ],
+      "matrix": [
+        0.009999999776482582,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.009999999776482582,
+        0.0,
+        0.0,
+        -0.009999999776482582,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "49b770c2d80d453aa6fe620b09b05c9c.fbx"
+    },
+    {
+      "children": [
+        3
+      ],
+      "name": "RootNode"
+    },
+    {
+      "children": [
+        4
+      ],
+      "matrix": [
+        -9.472399711608887,
+        1.1600343987066137e-15,
+        1.1600343987066133e-15,
+        0.0,
+        1.1600343987066137e-15,
+        9.472399711608887,
+        1.1600343987066137e-15,
+        0.0,
+        -1.1600343987066133e-15,
+        1.1600343987066137e-15,
+        -9.472399711608887,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "DuckSeason_Camera"
+    },
+    {
+      "children": [
+        5
+      ],
+      "matrix": [
+        100.0,
+        -2.6649581664227256e-30,
+        -2.7369110631344083e-46,
+        0.0,
+        9.197987729953093e-34,
+        0.034514567042154276,
+        -99.99999404372313,
+        0.0,
+        2.6649580076904385e-30,
+        99.99999404372313,
+        0.034514567042154276,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "camera_ARM"
+    },
+    {
+      "children": [
+        6,
+        8,
+        7
+      ],
+      "name": "Object_5"
+    },
+    {
+      "children": [
+        9
+      ],
+      "name": "_rootJoint"
+    },
+    {
+      "matrix": [
+        -947.2399711608887,
+        1.1600343987066134e-13,
+        1.160034525035658e-13,
+        0.0,
+        1.1604348367910434e-13,
+        0.3269357748960522,
+        947.2399147406536,
+        0.0,
+        1.1596339487178983e-13,
+        947.2399147406538,
+        -0.32693577489605224,
+        0.0,
+        0.0,
+        6.776263578034403e-21,
+        -3.308722450212111e-24,
+        1.0
+      ],
+      "name": "Object_7"
+    },
+    {
+      "mesh": 0,
+      "name": "Object_8",
+      "skin": 0
+    },
+    {
+      "children": [
+        10
+      ],
+      "name": "Camera_00",
+      "rotation": [
+        -1.3765500739282288e-07,
+        0.7072288990020752,
+        -0.7069846391677856,
+        -1.377025142801358e-07
+      ]
+    },
+    {
+      "matrix": [
+        1.0,
+        -3.148586210807142e-23,
+        -2.5849394142282115e-26,
+        0.0,
+        3.148586210807142e-23,
+        1.0,
+        0.0,
+        0.0,
+        2.5849394142282115e-26,
+        -8.138904595410838e-49,
+        1.0,
+        0.0,
+        5.626144143122678e-25,
+        0.019050000235438347,
+        0.0,
+        1.0
+      ],
+      "name": "Camera_end"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Sketchfab_Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "skins": [
+    {
+      "inverseBindMatrices": 5,
+      "joints": [
+        6,
+        9
+      ],
+      "skeleton": 6
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "accessors": [
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 609,
+      "max": [
+        9.963850021362305,
+        9.963842391967773,
+        1.4870293140411377
+      ],
+      "min": [
+        -9.963848114013672,
+        -9.963848114013672,
+        -1.834073781967163
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 3,
+      "byteOffset": 7308,
+      "componentType": 5126,
+      "count": 609,
+      "max": [
+        0.6050122976303101,
+        0.6050122976303101,
+        1.0
+      ],
+      "min": [
+        -0.6050122976303101,
+        -0.6050122976303101,
+        0.7948002219200134
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 609,
+      "max": [
+        0.9973527789115906,
+        0.2921086847782135,
+        0.6068404316902161,
+        -1.0
+      ],
+      "min": [
+        0.7859796285629272,
+        -0.11914834380149841,
+        -0.606827974319458,
+        -1.0
+      ],
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 609,
+      "max": [
+        0.998379647731781,
+        0.9999001622200012
+      ],
+      "min": [
+        9.991740807890892e-05,
+        9.995698928833008e-05
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5125,
+      "count": 3456,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 10,
+      "max": [
+        1.0,
+        2.084321417176148e-14,
+        3.8941436741879443e-07,
+        0.0,
+        3.8941436741879443e-07,
+        1.0,
+        0.0,
+        0.0,
+        4.724415371176911e-14,
+        1.0,
+        1.0,
+        0.0,
+        8.839654922485352,
+        1.4571133852005005,
+        8.839653968811035,
+        1.0
+      ],
+      "min": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.7484555314695172e-07,
+        -1.0,
+        0.0,
+        -5.557730450443839e-15,
+        0.0,
+        -1.7484555314695172e-07,
+        0.0,
+        -8.839654922485352,
+        0.0,
+        -8.839654922485352,
+        1.0
+      ],
+      "type": "MAT4"
+    },
+    {
+      "bufferView": 0,
+      "componentType": 5123,
+      "count": 609,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "byteOffset": 9744,
+      "componentType": 5126,
+      "count": 609,
+      "max": [
+        1.0,
+        0.49851155281066895,
+        0.11502354592084885,
+        0.0
+      ],
+      "min": [
+        0.501488447189331,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "type": "VEC4"
+    }
+  ],
+  "asset": {
+    "extras": {
+      "author": "photon (that one larry) (https://sketchfab.com/Professor_E12)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/pro4ik-utcm-shield-c7e850a8d44c49898893e1fd2cc5bce8",
+      "title": "Pro4ik UTCM shield"
+    },
+    "generator": "Sketchfab-17.15.0",
+    "version": "2.0"
+  },
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 4872,
+      "byteStride": 8,
+      "name": "shortBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 13824,
+      "byteOffset": 4872,
+      "name": "floatBufferViews",
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 4872,
+      "byteOffset": 18696,
+      "byteStride": 8,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 14616,
+      "byteOffset": 23568,
+      "byteStride": 12,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 19488,
+      "byteOffset": 38184,
+      "byteStride": 16,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 640,
+      "byteOffset": 57672,
+      "name": "floatBufferViews"
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 58312,
+      "uri": "scene.bin"
+    }
+  ],
+  "extensionsUsed": [
+    "KHR_materials_emissive_strength",
+    "KHR_materials_specular"
+  ],
+  "images": [
+    {
+      "uri": "textures/force_shield_phase_1_baseColor.png"
+    },
+    {
+      "uri": "textures/force_shield_phase_1_emissive.png"
+    },
+    {
+      "uri": "textures/force_shield_phase_1_normal.png"
+    }
+  ],
+  "materials": [
+    {
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "emissiveFactor": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emissiveTexture": {
+        "index": 1
+      },
+      "extensions": {
+        "KHR_materials_emissive_strength": {
+          "emissiveStrength": 9.606308154195398
+        },
+        "KHR_materials_specular": {
+          "specularColorFactor": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "specularFactor": 1.0
+        }
+      },
+      "name": "force_shield_phase_1",
+      "normalTexture": {
+        "index": 2
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.5
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Object_0",
+      "primitives": [
+        {
+          "attributes": {
+            "JOINTS_0": 6,
+            "NORMAL": 1,
+            "POSITION": 0,
+            "TANGENT": 2,
+            "TEXCOORD_0": 3,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 3,
+            "TEXCOORD_3": 3,
+            "WEIGHTS_0": 7
+          },
+          "indices": 4,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "children": [
+        1
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.220446049250313e-16,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        2.220446049250313e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Sketchfab_model"
+    },
+    {
+      "children": [
+        2
+      ],
+      "name": "root"
+    },
+    {
+      "children": [
+        3
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.220446049250313e-16,
+        1.0,
+        0.0,
+        0.0,
+        -1.0,
+        2.220446049250313e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "GLTF_SceneRootNode"
+    },
+    {
+      "children": [
+        4
+      ],
+      "name": "shieldndz_ARM_10"
+    },
+    {
+      "children": [
+        5,
+        7,
+        6
+      ],
+      "name": "GLTF_created_0"
+    },
+    {
+      "children": [
+        8
+      ],
+      "name": "GLTF_created_0_rootJoint"
+    },
+    {
+      "name": "shield.dmx_9"
+    },
+    {
+      "mesh": 0,
+      "name": "Object_7",
+      "skin": 0
+    },
+    {
+      "children": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "name": "Bone_8",
+      "rotation": [
+        0.70710688829422,
+        5.338507236274381e-08,
+        5.3385068810030134e-08,
+        0.7071066498756409
+      ]
+    },
+    {
+      "name": "Bone.001_0",
+      "translation": [
+        7.727869615337113e-07,
+        -1.457112431526184,
+        -8.839653968811035
+      ]
+    },
+    {
+      "name": "Bone.002_1",
+      "rotation": [
+        -4.371123907276342e-08,
+        1.257314531080602e-22,
+        0.0,
+        1.0
+      ],
+      "translation": [
+        8.839654922485352,
+        -1.4571126699447632,
+        1.7644390482018935e-06
+      ]
+    },
+    {
+      "name": "Bone.003_2",
+      "translation": [
+        -1.545574150441098e-06,
+        -1.4571133852005005,
+        8.839654922485352
+      ]
+    },
+    {
+      "name": "Bone.004_3",
+      "rotation": [
+        -4.371422335225361e-08,
+        1.257314531080602e-22,
+        0.0,
+        1.0
+      ],
+      "translation": [
+        -8.839654922485352,
+        -1.4571126699447632,
+        -1.934652118507074e-06
+      ]
+    },
+    {
+      "name": "Bone.005_4",
+      "translation": [
+        6.250580310821533,
+        -1.457112431526184,
+        -6.2505784034729
+      ]
+    },
+    {
+      "name": "Bone.006_5",
+      "rotation": [
+        3.3087224502121107e-22,
+        -3.178651297730539e-08,
+        0.0,
+        1.0
+      ],
+      "translation": [
+        6.2505784034729,
+        -1.4571131467819214,
+        6.25058126449585
+      ]
+    },
+    {
+      "name": "Bone.007_6",
+      "translation": [
+        -6.25058126449585,
+        -1.4571131467819214,
+        6.250578880310059
+      ]
+    },
+    {
+      "name": "Bone.008_7",
+      "rotation": [
+        -1.2440796412797536e-21,
+        1.1920928244535389e-07,
+        8.470329472543003e-22,
+        1.0
+      ],
+      "translation": [
+        -6.2505784034729,
+        -1.457112431526184,
+        -6.250580787658691
+      ]
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Sketchfab_Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "skins": [
+    {
+      "inverseBindMatrices": 5,
+      "joints": [
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "skeleton": 5
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    }
+  ]
+}
